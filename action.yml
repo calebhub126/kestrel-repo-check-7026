@@ -1,0 +1,13 @@
+name: "Kestrel Repo Check 7026"
+author: "calebhub126"
+description: "Fast automated workflow utility and repository starter guide"
+branding:
+  icon: "activity"
+  color: "blue"
+runs:
+  using: "composite"
+  steps:
+    - name: Verify workspace
+      shell: bash
+      run: |
+        echo "Kestrel Repo Check 7026 initialized"
